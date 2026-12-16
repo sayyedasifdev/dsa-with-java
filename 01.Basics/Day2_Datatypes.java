@@ -1,4 +1,4 @@
-void main () {
+static void main () {
      // Numeric DT - short, byte , int, long
      
      byte num1 = 127;
