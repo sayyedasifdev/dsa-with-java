@@ -116,7 +116,7 @@ static void main() {
             break;
 
         default :
-        System.out.println("Sunday");
+        System.out.println("Sun");
         break;
         
     }
