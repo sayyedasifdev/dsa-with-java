@@ -30,3 +30,4 @@ public class Day4_TakingInput {
     }
 
 }
+
