@@ -27,54 +27,72 @@ public class Day6_Patterns {
         // int n = 5;
         // for (int row = 1; row <= n; row++) {
 
-        //     // for each row
+        // // for each row
 
-        //     // spaces
-        //     for (int col = 1; col <= n - row; col++) {
-        //         System.out.print("  ");
-        //     }
-        //     // star
-        //     for (int col = 1; col <= n; col++) {
-        //         System.out.print("* ");
-        //     }
-        //     System.out.println();
+        // // spaces
+        // for (int col = 1; col <= n - row; col++) {
+        // System.out.print(" ");
         // }
-
+        // // star
+        // for (int col = 1; col <= n; col++) {
+        // System.out.print("* ");
+        // }
+        // System.out.println();
+        // }
 
         // patteren 3. payramid
 
         // int n = 5;
 
         // for(int row = 1; row<=n; row++){
-        //     // for each row
-        //     // spaces
-        //     for(int col = 1; col<=n-row;col++){
-        //         System.out.print("  ");
-        //     }
-            
-        //     // stars
-        //     for(int col = 1; col<=2*row-1; col++){
-        //         System.out.print("*");
+        // // for each row
+        // // spaces
+        // for(int col = 1; col<=n-row;col++){
+        // System.out.print(" ");
+        // }
+
+        // // stars
+        // for(int col = 1; col<=2*row-1; col++){
+        // System.out.print("*");
+        // }
+        // System.out.println();
+        // }
+
+        // patteren 4. inverted triangle
+
+        // int n = 5;
+
+        // for(int row = 1; row<=n;row++){
+
+        // // spaces
+        // for(int col = 1; col<=row-1;col++){
+        // System.out.print(" ");
+        // }
+        // for(int col = 1; col<=2*n-row-(row-1);col++){
+        // System.out.print("* ");
+        // }
+        // System.out.println();
+        // }
+
+        // patteren 5. hallow
+
+        // int n = 5;
+        // for (int row = 1; row <= n; row++) {
+        //     for (int col = 1; col <= 6; col++) {
+        //         if (row == 1 || row == n) {
+        //             System.out.print("* ");
+        //         } else {
+        //             if (col == 1 || col == 6) {
+        //                 System.out.print("* ");
+        //             } else {
+        //                 System.out.print("  ");
+        //             }
+
+        //         }
         //     }
         //     System.out.println();
         // }
 
-        // patteren 4. inverted triangle
-        int n = 5;
-
-        for(int row = 1; row<=n;row++){
-
-            // spaces
-            for(int col = 1; col<=row-1;col++){
-                System.out.print("  ");
-            }
-            for(int col = 1; col<=2*n-row-(row-1);col++){
-                System.out.print("* ");
-            }
-            System.out.println();
-        }
-
-        
     }
 
 }
