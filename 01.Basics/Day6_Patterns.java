@@ -195,12 +195,12 @@ public class Day6_Patterns {
         //         System.out.print("* ");
         //     }
 
-        //     // part2
+        //     // part 2
         //     for (int col = 1; col <= 2 * (n - row); col++) {
         //         System.out.print("  ");
         //     }
 
-        //     // part3
+        //     // part 3
         //     for (int col = 1; col <= row; col++) {
         //         System.out.print("* ");
         //     }
