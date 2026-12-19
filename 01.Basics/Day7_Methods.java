@@ -30,6 +30,10 @@ public class Day7_Methods {
         }
     }
 
+    static  void MultipleNum(int a , int b){
+        int anser = a*b;
+        System.out.println(anser);
+    }
     
     static void main() {
         WELCOMEMESSAGE();
@@ -37,7 +41,7 @@ public class Day7_Methods {
         System.out.println(result);
         IsEven(20);
         int num = GetLargestNum(242,42);
-        System.out.println("largest Num " + num);
-
+        System.out.println("largest Number " + num);
+        MultipleNum(20, 12);
     }
 }
