@@ -252,18 +252,18 @@ public class Day6_Patterns {
 
         // patteren 12. alphabet right triangle with Capital later.
 
-        int n = 5;
-        for(int row=1;row<=n;row++){
-            for(int col=1;col<=row;col++){
-                int a = n-col;
-                int b = 'A';
-                int answer = a+b;
-                char ansChar = (char)answer;
+        // int n = 5;
+        // for(int row=1;row<=n;row++){
+        //     for(int col=1;col<=row;col++){
+        //         int a = n-col;
+        //         int b = 'A';
+        //         int answer = a+b;
+        //         char ansChar = (char)answer;
 
-                System.out.print(ansChar + " ");
-            }
-            System.out.println();
-        }
+        //         System.out.print(ansChar + " ");
+        //     }
+        //     System.out.println();
+        // }
     }
 
 }
