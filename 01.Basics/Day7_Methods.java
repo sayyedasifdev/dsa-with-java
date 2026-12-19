@@ -32,12 +32,12 @@ public class Day7_Methods {
 
     
     static void main() {
-        // WELCOMEMESSAGE();
-        // int result = Add(1, 2);
-        // System.out.println(result);
-        // IsEven(20);
-        // int num = GetLargestNum(242,42);
-        // System.out.println("largest Num " + num);
+        WELCOMEMESSAGE();
+        int result = Add(1, 2);
+        System.out.println(result);
+        IsEven(20);
+        int num = GetLargestNum(242,42);
+        System.out.println("largest Num " + num);
 
     }
 }
