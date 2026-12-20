@@ -49,4 +49,28 @@ static void main() {
     // System.out.println("second value " + brr[1]);
     // System.out.println("third value " + brr[2]);
 
+    
+    // 2D array
+//     int arr[][] = new int[3][4];
+
+//    int brr[][] = { 
+//         { 2, 5 ,4},
+//         { 7, 3 ,4,3}, 
+//         { 5, 3,8 }, 
+//     };
+    
+
+//         int rowLength = brr.length;
+//         // int colLength = brr[0].length;
+//         // System.out.println(brr[1].length);
+        
+//         for(int row=0;row<=rowLength-1;row++){
+//             int colLength = brr[row].length;
+//             for(int col=0;col<=colLength-1;col++){
+                
+//                 System.out.print(brr[row][col]+ " ");
+//             }
+//             System.out.println();
+//         }
+
 }
