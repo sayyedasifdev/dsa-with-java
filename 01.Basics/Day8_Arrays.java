@@ -74,36 +74,36 @@ static void main() {
 //         }
 
 
-// int arr[][] =  new int[2][3];
+int arr[][] =  new int[2][3];
 
-// Scanner sc  = new Scanner(System.in);
+Scanner sc  = new Scanner(System.in);
 
-//     for(int i = 0; i<=arr.length-1;i++){
-//         for(int j = 0; j<=arr[i].length-1; j++){
-//             System.out.println("Provide value for row = " + i + "\n" + " provide value for column " + j);
+    for(int i = 0; i<=arr.length-1;i++){
+        for(int j = 0; j<=arr[i].length-1; j++){
+            System.out.println("Provide value for row = " + i + "\n" + " provide value for column " + j);
             
-//              arr[i][j] = sc.nextInt();
-//         }
-        
-//     } 
-//     for(int row=0;row<=arr.length-1;row++){
-//         for(int col=0;col<=arr[row].length-1;col++){
-//             System.out.print(arr[row][col] + " ");
-//         }
-//         System.out.println();
-//     }
-
-
-int arr[][] = {{4,23,5},{14, 55,3}};
-int maxValue = arr[0][0];
-
-    for(int i=0;i<arr.length;i++){
-        for(int j = 0; j<arr[i].length; j++){
-            if(arr[i][j] < maxValue){
-                maxValue = arr[i][j];
-            }
+             arr[i][j] = sc.nextInt();
         }
+        
+    } 
+    for(int row=0;row<=arr.length-1;row++){
+        for(int col=0;col<=arr[row].length-1;col++){
+            System.out.print(arr[row][col] + " ");
+        }
+        System.out.println();
     }
-    System.out.println(maxValue);
+
+
+// int arr[][] = {{4,23,5},{14, 55,3}};
+// int maxValue = arr[0][0];
+
+//     for(int i=0;i<arr.length;i++){
+//         for(int j = 0; j<arr[i].length; j++){
+//             if(arr[i][j] < maxValue){
+//                 maxValue = arr[i][j];
+//             }
+//         }
+//     }
+//     System.out.println(maxValue);
 
 }
