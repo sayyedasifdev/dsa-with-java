@@ -51,14 +51,14 @@ static void main() {
     // }
 
 
-    // String CheckLength = "asif";
-    // int count = 0;
-    // char[] crr = CheckLength.toCharArray();
+    String CheckLength = "asif";
+    int count = 0;
+    char[] crr = CheckLength.toCharArray();
 
-    // for(char ch:crr){
-    //   count = count+1;
-    // }
+    for(char ch:crr){
+      count = count+1;
+    }
 
-    // System.out.println(count);
+    System.out.println(count);
     
 }
