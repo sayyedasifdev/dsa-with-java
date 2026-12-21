@@ -50,6 +50,7 @@ static void main() {
     //     System.out.println(str.charAt(i));
     // }
 
+
     // String CheckLength = "asif";
     // int count = 0;
     // char[] crr = CheckLength.toCharArray();
@@ -57,6 +58,7 @@ static void main() {
     // for(char ch:crr){
     //   count = count+1;
     // }
+
     // System.out.println(count);
     
 }
