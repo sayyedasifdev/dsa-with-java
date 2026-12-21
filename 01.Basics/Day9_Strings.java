@@ -34,4 +34,29 @@ static void main() {
 
 
     
+    // paractice problems
+    // print each charactor of the string
+    
+//    String name = "asif";
+
+//    char[] crr = name.toCharArray();
+
+//    for(char ch:crr){
+//     System.out.println(ch);
+//    }
+    
+
+    // for(int i = 0; i<str.length();i++){
+    //     System.out.println(str.charAt(i));
+    // }
+
+    // String CheckLength = "asif";
+    // int count = 0;
+    // char[] crr = CheckLength.toCharArray();
+
+    // for(char ch:crr){
+    //   count = count+1;
+    // }
+    // System.out.println(count);
+    
 }
