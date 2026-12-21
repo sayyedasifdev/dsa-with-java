@@ -37,8 +37,8 @@ static void main() {
     // paractice problems
     // print each charactor of the string
     
-//    String name = "asif";
-
+    
+    //    String name = "asif";
 //    char[] crr = name.toCharArray();
 
 //    for(char ch:crr){
