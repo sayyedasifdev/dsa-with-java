@@ -4,6 +4,14 @@ static void getVowelCount(String num){
     int count = 0;
     char[] ChangeToNum = num.toLowerCase().toCharArray();
 
+    
+    for(int ch : ChangeToNum){
+        if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u'){
+            count++;
+        }
+
+    }
+    System.out.println(count);
 }
 
 
