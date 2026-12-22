@@ -4,7 +4,6 @@ static void getVowelCount(String num){
     int count = 0;
     char[] ChangeToNum = num.toLowerCase().toCharArray();
 
-    
     for(int ch : ChangeToNum){
         if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u'){
             count++;
@@ -20,12 +19,12 @@ static void main() {
     getVowelCount("thisisme");
     
 
-    // String firstName = "Sayyed";
-    // String secondName = new String("Asif");
+    String firstName = "Sayyed";
+    String secondName = new String("Asif");
 
-    // System.out.println(firstName + " " + secondName);
-    // System.out.println(firstName.charAt(0));
-    // System.out.println(firstName.length());
+    System.out.println(firstName + " " + secondName);
+    System.out.println(firstName.charAt(0));
+    System.out.println(firstName.length());
 
     
     // String str1 = "sayyed";
