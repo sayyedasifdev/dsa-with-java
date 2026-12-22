@@ -19,24 +19,24 @@ static void main() {
     getVowelCount("thisisme");
     
 
-    String firstName = "Sayyed";
-    String secondName = new String("Asif");
+    // String firstName = "Sayyed";
+    // String secondName = new String("Asif");
 
-    System.out.println(firstName + " " + secondName);
-    System.out.println(firstName.charAt(0));
-    System.out.println(firstName.length());
+    // System.out.println(firstName + " " + secondName);
+    // System.out.println(firstName.charAt(0));
+    // System.out.println(firstName.length());
 
     
-    // String str1 = "sayyed";
-    // String str2 = "SAYYED";
+    String str1 = "sayyed";
+    String str2 = "SAYYED";
 
     // comparison , .equals,.equalsIgnoreCase,==
-    // if(str1.equalsIgnoreCase(str2)){
-    // System.out.println("Both value are equal");
-    // }else{
-    // System.out.println("Both value are not equal");
+    if(str1.equalsIgnoreCase(str2)){
+    System.out.println("Both value are equal");
+    }else{
+    System.out.println("Both value are not equal");
 
-    // }
+    }
 
     
     // Taking input
