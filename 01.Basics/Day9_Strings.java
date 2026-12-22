@@ -1,22 +1,15 @@
 import java.util.Scanner;
 
-// static void getVowelCount(String num){
-//     int count = 0;
-//     char[] ChangeToNum = num.toLowerCase().toCharArray();
+static void getVowelCount(String num){
+    int count = 0;
+    char[] ChangeToNum = num.toLowerCase().toCharArray();
 
-//     for(int ch : ChangeToNum){
-//         if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u'){
-//             count++;
-//         }
-
-//     }
-//     System.out.println(count);
-// }
+}
 
 
 static void main() {
 
-    // getVowelCount("thisisme");
+    getVowelCount("thisisme");
     
 
     // String firstName = "Sayyed";
