@@ -1,6 +1,24 @@
 import java.util.Scanner;
 
+static void getVowelCount(String num){
+    int count = 0;
+    char[] ChangeToNum = num.toLowerCase().toCharArray();
+
+    for(int ch : ChangeToNum){
+        if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u'){
+            count++;
+        }
+
+    }
+    System.out.println(count);
+}
+
+
 static void main() {
+
+    getVowelCount("aeiou");
+    
+
     // String firstName = "Sayyed";
     // String secondName = new String("Asif");
 
@@ -33,32 +51,4 @@ static void main() {
     // System.out.println("Value of Next " + inp2);
 
 
-    
-    // paractice problems
-    // print each charactor of the string
-    
-    
-    //    String name = "asif";
-//    char[] crr = name.toCharArray();
-
-//    for(char ch:crr){
-//     System.out.println(ch);
-//    }
-    
-
-    // for(int i = 0; i<str.length();i++){
-    //     System.out.println(str.charAt(i));
-    // }
-
-
-    String CheckLength = "asif";
-    int count = 0;
-    char[] crr = CheckLength.toCharArray();
-
-    for(char ch:crr){
-      count = count+1;
-    }
-
-    System.out.println(count);
-    
 }
