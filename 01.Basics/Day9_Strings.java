@@ -16,7 +16,7 @@ static void getVowelCount(String num){
 
 static void main() {
 
-    getVowelCount("aeiou");
+    getVowelCount("thisisme");
     
 
     // String firstName = "Sayyed";
