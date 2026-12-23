@@ -77,7 +77,13 @@ static void main() {
       System.out.println("Upgrade to premium");
    }
 
-  
+   // Ternary condtion
+
+   int streakDays = 35;
+   String status = (streakDays >= 30) ? "Consistency" : "irregular";
+
+   System.out.println(status);
+
    // Switch condition
 
    int DAY = 3;
