@@ -1,19 +1,5 @@
 static void main() {
-   // IF conditions
-
-   int dailyParactice = 12;
-
-   if (dailyParactice >= 10) {
-      System.out.println("Good Consistency");
-   }
-
-   int age = 20;
-
-   if (age >= 18) {
-
-      System.out.println("you are elible to vote");
-   }
-
+ 
    // IF-ELSE condtions
 
    int score = 32;
