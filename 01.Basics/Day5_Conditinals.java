@@ -10,20 +10,11 @@ static void main() {
     int age = 20;
 
     if(age>=18){
-      
+
     System.out.println("you are elible to vote");
     }
 
-    // IF-ELSE condtions
-
-    int score = 32;
-
-    if(score>=50){
-    System.out.println("Pass");
-    }else {
-    System.out.println("Fail");
-    }
-
+    
     int Age = 20;
 
     if (Age >= 18) {
