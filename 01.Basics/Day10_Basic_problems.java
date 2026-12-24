@@ -24,10 +24,5 @@ static void main() {
     
     Scanner sc = new Scanner(System.in);
 
-    System.out.println("Enter your name");
-
-    String val = sc.nextLine();
-
-    System.out.println("\"" + val + "\"");
 
 }
