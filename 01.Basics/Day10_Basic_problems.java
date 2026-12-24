@@ -4,13 +4,13 @@ static void main() {
     // assignment 1 . input and ouput
     // 1. Write a program to print Hello student on the screen.
 
-    Scanner sc = new Scanner(System.in);
+    // Scanner sc = new Scanner(System.in);
 
-    System.out.println("Enter your name ");
-    String str1 = sc.nextLine();
-    System.out.println("Your name is " + str1);
+    // System.out.println("Enter your name ");
+    // String str1 = sc.nextLine();
+    // System.out.println("Your name is " + str1);
 
-    // 2. Write a program to print Hello in the first line and students in the
+    // // 2. Write a program to print Hello in the first line and students in the
     // second line.
 
     // Scanner sc = new Scanner(System.in);
@@ -20,9 +20,12 @@ static void main() {
     // System.out.println("Your name is " + str2);
 
     // 3.Write a program to print "AlgoDev!" on the screen (with double quotes).
-    // Scanner sc = new Scanner(System.in);
+    Scanner sc = new Scanner(System.in);
 
-    // String val = "hellow";
-    
+    System.out.println("Enter your name");
+
+    String val = sc.nextLine();
+
+    System.out.println("\"" + val + "\"");
 
 }
