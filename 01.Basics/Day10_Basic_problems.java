@@ -20,12 +20,12 @@ static void main() {
     // System.out.println("Your name is " + str2);
 
     // 3.Write a program to print "AlgoDev!" on the screen (with double quotes).
-    Scanner sc = new Scanner(System.in);
+    // Scanner sc = new Scanner(System.in);
 
-    System.out.println("Enter your name");
+    // System.out.println("Enter your name");
 
-    String val = sc.nextLine();
+    // String val = sc.nextLine();
 
-    System.out.println("\"" + val + "\"");
+    // System.out.println("\"" + val + "\"");
 
 }
