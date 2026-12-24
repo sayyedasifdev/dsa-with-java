@@ -57,7 +57,7 @@ static void main() {
 
     // Unary Operators ++a, a++ , --a, a--
 
-    int activeUsers = 100;
+    int activeUsers = 63;
 
     int prefix = ++activeUsers;
     // first inc later utilized
@@ -65,8 +65,8 @@ static void main() {
     int postfix = activeUsers++;
     // first utilized later inc
 
-    System.out.println(prefix);
-    System.out.println(postfix);
+    System.out.println("Prefix " + prefix);
+    System.out.println("postfix " + postfix);
 
     System.out.println(activeUsers);
 

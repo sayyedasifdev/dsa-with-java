@@ -7,7 +7,7 @@ static void main() {
     // int arr[] = {23,53,15,55};
     // int maxValue = arr[0];
 
-    // for(int i = 0;i<=arr.length-1;i++){
+    // for(int i = 0;i<arr.length;i++){
     // if(arr[i] < maxValue){
     // maxValue = arr[i];
     // }
@@ -16,8 +16,8 @@ static void main() {
 
     // Scanner sc = new Scanner(System.in);
 
-    // int array[] = new int[4];
-
+    int array[] = new int[4];
+    
     // for(int i = 0; i<=array.length-1;i++){
     // System.out.println("provide value of array" + i);
 
@@ -41,6 +41,7 @@ static void main() {
     // for(int val: brr){
     // System.out.println(val);
     // }
+    
     // for(int index = 0; index<=brr.length-1;index++){
     // System.out.println(brr[index]);
     // }
