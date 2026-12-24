@@ -13,14 +13,14 @@ static void main() {
     // 2. Write a program to print Hello in the first line and students in the
     // second line.
 
-    Scanner sc = new Scanner(System.in);
+    // Scanner sc = new Scanner(System.in);
 
-    System.out.println("Enter your name ");
-    String str2 = sc.nextLine();
-    System.out.println("Your name is " + str2);
+    // System.out.println("Enter your name ");
+    // String str2 = sc.nextLine();
+    // System.out.println("Your name is " + str2);
 
     // 3.Write a program to print "AlgoDev!" on the screen (with double quotes).
-    Scanner sc = new Scanner(System.in);
+    // Scanner sc = new Scanner(System.in);
 
     // String val = "hellow";
     
