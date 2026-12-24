@@ -29,11 +29,14 @@ static void main() {
 
 
     // 4.Write a program to print \n on the screen.
-    System.out.println("\\n");
+    // System.out.println("\\n");
 
-    // 5.Write a program to print \r on the screen.
-    System.out.println("\\r");
+    // // 5.Write a program to print \r on the screen.
+    // System.out.println("\\r");
 
+    // // 6.Write a program to print "Teacher's Day" on the screen (with double and single quotes).
+    // System.out.println("\"Teacher\'s Day\"");
 
+    
 
 }
