@@ -27,4 +27,5 @@ static void main() {
 
     String val = sc.nextLine();
 
+    System.out.println("\"" + val + "\"");
 }
