@@ -38,5 +38,17 @@ static void main() {
 
     }
 
+    
+    // Taking input
+    // Scanner sc = new Scanner(System.in);
+
+    // System.out.println("provide value for input");
+    // String inp = sc.nextLine();
+    // System.out.println("provide value for input");
+    // String inp2 = sc.next();
+
+    // System.out.println("Value of Nextline " + inp);
+    // System.out.println("Value of Next " + inp2);
+
 
 }
