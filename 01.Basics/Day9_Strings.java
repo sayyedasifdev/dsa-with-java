@@ -47,8 +47,5 @@ static void main() {
     // System.out.println("provide value for input");
     // String inp2 = sc.next();
 
-    // System.out.println("Value of Nextline " + inp);
-    // System.out.println("Value of Next " + inp2);
-
 
 }
