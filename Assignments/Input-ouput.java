@@ -80,5 +80,16 @@ static void main () {
     // System.out.print("Area of Rectangle -> " + area);
 
     
-    
+    // 10 . Write a program to find the area of the circle (Take radius from user).
+    // Scanner sc = new Scanner(System.in);
+
+    // System.out.println("enter a radius for circle");
+
+    // int radius = sc.nextInt();
+
+    // float Pi = 3.14f;
+
+    // float Area = (Pi*Pi)+radius;
+
+    // System.out.println("Area of " + Area);
 }
