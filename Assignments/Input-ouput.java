@@ -66,30 +66,7 @@ static void main () {
 
     // System.out.println("Square of " + num1 + " is " + sqr);
 
-    // 9 . Write a program to calculate area of a rectangle.
-    // Scanner sc = new Scanner(System.in);
-
-    // System.out.print("Enter length of Rectangle ");
-    // int lenght = sc.nextInt();
-
-    // System.out.print("Enter width of Rectangle ");
-    // int width = sc.nextInt();
-
-    // int area = lenght * width;
-
-    // System.out.print("Area of Rectangle -> " + area);
 
     
-    // 10 . Write a program to find the area of the circle (Take radius from user).
-    // Scanner sc = new Scanner(System.in);
-
-    // System.out.println("enter a radius for circle");
-
-    // int radius = sc.nextInt();
-
-    // float Pi = 3.14f;
-
-    // float Area = (Pi*Pi)+radius;
-
-    // System.out.println("Area of " + Area);
+    
 }
