@@ -57,11 +57,11 @@ public class Characters {
         // Scanner sc = new Scanner(System.in);
 
         // System.out.println("Enter a number");
-        // String num = sc.next();
+        // int num = sc.next();
 
-        // int length = num.length()-1;
+        // int lastDigit = num%10;
 
-        // System.out.println(num.charAt(length));
+        // System.out.println(lastDigit);
 
     
     }
