@@ -26,7 +26,9 @@ public class Student {
     // }
 
     // methods/behaviour
-    
+    public void sleep() {
+        System.out.println(name + " " + "Sleeping");
+    }
 
  
 }
