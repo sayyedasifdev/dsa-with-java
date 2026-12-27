@@ -5,6 +5,11 @@ public class App {
         Student A = new Student(1, "sayyed", 23);
             A.setName("strichu NeoroX");
             A.getName();
-    
+        // A.sleep();
+
+        // copy object
+        // Student B = new Student(A);
+        // B.sleep();
+       
     }
 }
