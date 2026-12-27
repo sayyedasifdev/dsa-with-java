@@ -19,5 +19,12 @@ public class Student {
         this.name = name;
         this.age = age;
     }
+       // public Student(Student ctorobj) {
+    // this.id = ctorobj.id;
+    // this.name = ctorobj.name;
+    // this.age = ctorobj.age;
+    // }
+
+   
  
 }
