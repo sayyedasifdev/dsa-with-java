@@ -25,6 +25,10 @@ public class Student {
     // this.age = ctorobj.age;
     // }
 
-   
+    // methods/behaviour
+    public void sleep() {
+        System.out.println(name + " " + "Sleeping");
+    }
+
  
 }
