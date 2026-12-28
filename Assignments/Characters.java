@@ -59,10 +59,6 @@ public class Characters {
         // System.out.println("Enter a number");
         // int num = sc.next();
 
-        // int lastDigit = num%10;
-
-        // System.out.println(lastDigit);
-
     
     }
 
