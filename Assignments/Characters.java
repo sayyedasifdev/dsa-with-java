@@ -52,6 +52,14 @@ public class Characters {
 
         // System.out.print("sorry, you can give three values");
 
+        // 4. Write a program to print the last digit of a given number.
+
+        // Scanner sc = new Scanner(System.in);
+
+        // System.out.println("Enter a number");
+        // int num = sc.next();
+
+    
     }
 
 }
