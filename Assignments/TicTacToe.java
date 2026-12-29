@@ -19,7 +19,7 @@ public class TicTacToe {
 
         while (!gameOver) {
 
-            // Display board
+            
             System.out.println("\nTic-Tac-Toe\n");
 
             for (int i = 0; i < 3; i++) {
