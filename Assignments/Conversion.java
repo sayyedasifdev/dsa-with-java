@@ -10,10 +10,8 @@ public class Conversion {
 
         double pkr = sc.nextDouble();
         double DollerRate = 184.23;
-        double conversion = (pkr/DollerRate);
+        // double conversion = (pkr/DollerRate);
         
-        System.out.println("Your USD amount is " + conversion);
-        sc.close();
         
     }
 }
