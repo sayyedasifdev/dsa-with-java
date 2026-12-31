@@ -16,5 +16,13 @@ public class Vehicle {
         this.model = model;
         this.noOfTyres = noOfTyres;
     }
+    
+    void startEngine(){
+        System.out.printf("Engine is Starting of %s : %s ",name,model);
+    }
+
+    void stopEngine(){
+        System.out.printf("Engine is stoping of %s : %s ",name,model);
+    }
 
 }
