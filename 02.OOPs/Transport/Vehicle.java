@@ -21,8 +21,5 @@ public class Vehicle {
         System.out.printf("Engine is Starting of %s : %s ",name,model);
     }
 
-    void stopEngine(){
-        System.out.printf("Engine is stoping of %s : %s ",name,model);
-    }
 
 }
