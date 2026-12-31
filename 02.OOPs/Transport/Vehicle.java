@@ -11,15 +11,6 @@ public class Vehicle {
         this.noOfTyres = -1;
     }
 
-     Vehicle(String name , String model , int noOfTyres){
-        this.name = name;
-        this.model = model;
-        this.noOfTyres = noOfTyres;
-    }
-    
-    void startEngine(){
-        System.out.printf("Engine is Starting of %s : %s ",name,model);
-    }
-
+   
 
 }
