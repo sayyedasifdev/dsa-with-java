@@ -5,12 +5,10 @@ public class Vehicle {
     public String model;
     public int noOfTyres;
 
-     Vehicle(){
+    Vehicle() {
         this.name = "";
         this.model = "";
         this.noOfTyres = -1;
     }
-
-   
 
 }
