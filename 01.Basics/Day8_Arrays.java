@@ -2,7 +2,20 @@ import java.util.Scanner;
 
 static void main() {
 
-   
+    // 1 D array
+    // find the maximum number of array
+    // int arr[] = {23,53,15,55};
+    // int maxValue = arr[0];
+
+    // for(int i = 0;i<arr.length;i++){
+    // if(arr[i] < maxValue){
+    // maxValue = arr[i];
+    // }
+    // }
+    // System.out.println(maxValue);
+
+    // Scanner sc = new Scanner(System.in);
+
     int array[] = new int[4];
     
     // for(int i = 0; i<=array.length-1;i++){
