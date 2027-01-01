@@ -17,9 +17,6 @@ public class Vehicle {
         this.noOfTyres = noOfTyres;
     }
 
-    void startEngine() {
-        System.out.printf("Engine is Starting of %s : %s ", name, model);
-    }
-
+  
 
 }
